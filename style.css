@@ -1,0 +1,155 @@
+:root {
+    --color-primary: #2563eb;       /* Azul principal */
+    --color-secondary: #e0f2fe;     /* Azul clarinho */
+    --color-tertiary: #1e293b;      /* Azul quase preto */
+    --color-button: #2563eb;        /* Botão azul */
+    --color-button-hover: #1d4ed8;  /* Hover azul mais escuro */
+    --color-text: #ffffff;          /* texto branco */
+    --color-white: #ffffff;         /*  Branco */
+}
+
+/* Reset */
+* {
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo do body */
+body { 
+    height: 100vh;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    color: var(--color-tertiary);
+}
+
+/* Container central */
+.main-content {
+    background: var(--color-white);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+    max-width: 900px;
+    width: 95%;
+}
+
+/* Banner */
+.header-banner {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: var(--color-primary);
+}
+
+/* Logo */
+.header-banner img {
+    width: 250px;
+    max-width: 100%;
+}
+
+/* Título principal */
+.main-title { 
+    font-size: 42px;
+    font-weight: 900;
+    font-family: "Merriweather", serif;
+    color: var(--color-white);
+    margin-bottom: 15px;
+}
+
+/* Seção de entrada */
+.input-section {
+    background: var(--color-secondary);
+    padding: 30px 20px 40px;
+    text-align: center;
+    border-radius: 20px 20px 0 0;
+}
+ /* Título da seção */
+.section-title { 
+    font-size: 28px; 
+    font-weight: 700;
+    color: var(--color-tertiary);
+    margin-bottom: 20px;
+}
+
+/* Input + botão adicionar */
+.input-wrapper { /* Container flexível */
+    display: flex; /* Flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    max-width: 600px; /* Largura máxima */
+    margin: 0 auto; /* Centraliza */
+    margin-top: 15px; /* Espaço acima */
+}
+
+.input-name {
+    flex: 1; /* Ocupa todo o espaço disponível */
+    padding: 12px; /* Espaçamento */
+    border: 2px solid var(--color-primary); /* Borda azul */
+    border-radius: 25px 0 0 25px; /* Bordas arredondadas */
+    font-size: 16px; /* Fonte maior */
+    outline: none; /* Remove a borda azul ao focar */
+}
+
+.button-add {
+    background: var(--color-primary);   /* Azul */
+    color: var(--color-text); /* Texto branco */
+    border: none;  /* Sem borda */
+    padding: 12px 20px; /* Espaçamento */
+    border-radius: 0 25px 25px 0; /* Bordas arredondadas */
+    cursor: pointer;/* Muda o cursor ao passar */
+    transition: 0.3s;/* Transição suave */
+}
+
+.button-add:hover { /* Efeito hover */
+    background: var(--color-button-hover);/* Azul mais escuro */
+}
+
+/* Listas */
+ul {
+    list-style-type: none; /* Remove marcadores */
+    margin-top: 20px; /* Espaço acima da lista */
+    font-size: 18px; /* Fonte maior */
+}
+ /* Lista de resultados */
+.result-list {
+    margin-top: 20px; /* Espaço extra acima da lista de resultados */
+    color: #059669; /* Verde */
+    font-size: 20px;  /* Fonte maior */
+    font-weight: bold;/* Negrito */
+}
+
+/* Botões de ação */
+.button-container { 
+    display: flex;/* Flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    flex-wrap: wrap; /* Permite quebra de linha */
+    gap: 15px; /* Espaçamento entre botões */
+    margin-top: 30px; /* Espaço acima */
+}
+/* Botão sortear */
+.button-draw {
+    display: flex; /* Flexbox */
+    align-items: center; /* Alinha verticalmente */
+    gap: 8px; /* Espaçamento entre ícone e texto */
+    background: var(--color-button); /* Azul */
+    color: var(--color-white); /* Texto branco */
+    border: none; /* Sem borda */
+    padding: 12px 25px; /* Espaçamento */
+    border-radius: 25px; /* Bordas arredondadas */
+    cursor: pointer; /* Muda o cursor ao passar */
+    font-size: 16px; /* Fonte maior */
+    transition: 0.3s; /* Transição suave */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* Sombra */
+}
+
+.button-draw:hover { /* Efeito hover */
+    background: var(--color-button-hover); /* Azul mais escuro */
+}
+
+.button-draw img { /* Ícone */
+    width: 20px; /* Tamanho do ícone */
+}
